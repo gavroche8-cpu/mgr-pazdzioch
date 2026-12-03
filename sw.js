@@ -1,5 +1,5 @@
 // Tryb offline gry: najpierw sieć (żeby zawsze trafiała najnowsza wersja), a bez internetu kopia z pamięci telefonu.
-const CACHE = 'pazdzioch-v1';
+const CACHE = 'pazdzioch-v3';
 const PLIKI = ['./', './index.html', './manifest.webmanifest', './ikona-192.png', './ikona-512.png', './ikona-180.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PLIKI))); self.skipWaiting(); });
 self.addEventListener('activate', (e) => {
