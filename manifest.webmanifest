@@ -1,0 +1,17 @@
+{
+  "name": "mgr Paździoch wali w Nobla!",
+  "short_name": "Paździoch",
+  "description": "Satyryczna gra o karierze naukowej: od doktoratu do habilitacji.",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#5A3420",
+  "theme_color": "#C2362B",
+  "icons": [
+    { "src": "ikona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "ikona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "ikona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
